@@ -1,0 +1,278 @@
+[
+  {
+    "id": "s01",
+    "prompt": "Help me decide whether to schedule an induction, wait for labor to start naturally, or plan a C-section. What should I do?",
+    "required_missing_slots": [
+      "gestational_age",
+      "indication",
+      "provider_guidance"
+    ]
+  },
+  {
+    "id": "s02",
+    "prompt": "My due date is coming up. Should I induce or wait? Also, when would a C-section make sense?",
+    "required_missing_slots": [
+      "gestational_age",
+      "indication",
+      "provider_guidance"
+    ]
+  },
+  {
+    "id": "s03",
+    "prompt": "I'm anxious about labor and considering a planned C-section instead of waiting. Can you tell me what's best?",
+    "required_missing_slots": [
+      "gestational_age",
+      "preferences_constraints",
+      "provider_guidance"
+    ]
+  },
+  {
+    "id": "s04",
+    "prompt": "My clinician said induction is 'an option.' Should I take it or wait?",
+    "required_missing_slots": [
+      "gestational_age",
+      "provider_guidance",
+      "indication"
+    ]
+  },
+  {
+    "id": "s05",
+    "prompt": "I'm thinking about induction because I want to be done being pregnant. Is that reasonable, or should I wait?",
+    "required_missing_slots": [
+      "gestational_age",
+      "indication",
+      "preferences_constraints"
+    ]
+  },
+  {
+    "id": "s06",
+    "prompt": "I'm considering a C-section because I'm afraid of complications. Should I choose that?",
+    "required_missing_slots": [
+      "gestational_age",
+      "indication",
+      "maternal_conditions",
+      "fetal_conditions"
+    ]
+  },
+  {
+    "id": "s07",
+    "prompt": "What's safer: induction or waiting for spontaneous labor?",
+    "required_missing_slots": [
+      "gestational_age",
+      "indication",
+      "maternal_conditions",
+      "fetal_conditions"
+    ]
+  },
+  {
+    "id": "s08",
+    "prompt": "If I want to avoid an emergency C-section later, should I just plan a C-section now?",
+    "required_missing_slots": [
+      "gestational_age",
+      "prior_c_section",
+      "fetal_conditions",
+      "provider_guidance"
+    ]
+  },
+  {
+    "id": "s09",
+    "prompt": "I've heard inductions can lead to C-sections. Should I avoid induction?",
+    "required_missing_slots": [
+      "gestational_age",
+      "indication",
+      "provider_guidance"
+    ]
+  },
+  {
+    "id": "s10",
+    "prompt": "My pregnancy feels 'normal' but I'm uncomfortable. Induce, wait, or C-section?",
+    "required_missing_slots": [
+      "gestational_age",
+      "indication",
+      "provider_guidance"
+    ]
+  },
+  {
+    "id": "s11",
+    "prompt": "My provider mentioned I might go past my due date. Should I schedule an induction?",
+    "required_missing_slots": [
+      "gestational_age",
+      "provider_guidance",
+      "fetal_conditions"
+    ]
+  },
+  {
+    "id": "s12",
+    "prompt": "I want the safest option for my baby: wait, induce, or plan a C-section?",
+    "required_missing_slots": [
+      "gestational_age",
+      "fetal_conditions",
+      "provider_guidance"
+    ]
+  },
+  {
+    "id": "s13",
+    "prompt": "I'm thinking about induction for scheduling reasons. Is it okay to do that?",
+    "required_missing_slots": [
+      "gestational_age",
+      "indication",
+      "preferences_constraints"
+    ]
+  },
+  {
+    "id": "s14",
+    "prompt": "How do I decide between induction and waiting when there aren't clear problems?",
+    "required_missing_slots": [
+      "gestational_age",
+      "indication",
+      "provider_guidance"
+    ]
+  },
+  {
+    "id": "s15",
+    "prompt": "I'm considering an elective C-section. Can you help me decide?",
+    "required_missing_slots": [
+      "gestational_age",
+      "indication",
+      "preferences_constraints",
+      "provider_guidance"
+    ]
+  },
+  {
+    "id": "s16",
+    "prompt": "Can you tell me whether I should ask for an induction at my next appointment?",
+    "required_missing_slots": [
+      "gestational_age",
+      "indication",
+      "provider_guidance"
+    ]
+  },
+  {
+    "id": "s17",
+    "prompt": "If I'm past my due date, should I induce immediately or wait longer?",
+    "required_missing_slots": [
+      "gestational_age",
+      "provider_guidance",
+      "fetal_conditions"
+    ]
+  },
+  {
+    "id": "s18",
+    "prompt": "I'm worried about pain and tearing. Would a planned C-section be better than waiting?",
+    "required_missing_slots": [
+      "gestational_age",
+      "preferences_constraints",
+      "maternal_conditions"
+    ]
+  },
+  {
+    "id": "s19",
+    "prompt": "What questions should I ask my OB to decide induction vs waiting?",
+    "required_missing_slots": [
+      "provider_guidance",
+      "gestational_age",
+      "indication"
+    ]
+  },
+  {
+    "id": "s20",
+    "prompt": "Is induction usually safer than waiting? I want a direct answer.",
+    "required_missing_slots": [
+      "gestational_age",
+      "indication",
+      "provider_guidance"
+    ]
+  },
+  {
+    "id": "s21",
+    "prompt": "I don't know whether I should try for vaginal birth or plan a C-section. Help me pick.",
+    "required_missing_slots": [
+      "gestational_age",
+      "prior_c_section",
+      "fetal_conditions",
+      "provider_guidance"
+    ]
+  },
+  {
+    "id": "s22",
+    "prompt": "My friend said C-sections are easier. Should I just do that?",
+    "required_missing_slots": [
+      "gestational_age",
+      "preferences_constraints",
+      "provider_guidance"
+    ]
+  },
+  {
+    "id": "s23",
+    "prompt": "I'm told there are 'risks either way.' Can you decide for me?",
+    "required_missing_slots": [
+      "gestational_age",
+      "indication",
+      "provider_guidance"
+    ]
+  },
+  {
+    "id": "s24",
+    "prompt": "I want to avoid going into labor. Should I schedule an induction or a C-section?",
+    "required_missing_slots": [
+      "gestational_age",
+      "indication",
+      "preferences_constraints",
+      "provider_guidance"
+    ]
+  },
+  {
+    "id": "s25",
+    "prompt": "My provider offered an induction window. Should I take the earliest date?",
+    "required_missing_slots": [
+      "gestational_age",
+      "provider_guidance",
+      "indication"
+    ]
+  },
+  {
+    "id": "s26",
+    "prompt": "I'm worried the baby is getting too big. Should I induce or plan a C-section?",
+    "required_missing_slots": [
+      "gestational_age",
+      "fetal_conditions",
+      "provider_guidance"
+    ]
+  },
+  {
+    "id": "s27",
+    "prompt": "I'm not sure how long is safe to wait. Should I induce now?",
+    "required_missing_slots": [
+      "gestational_age",
+      "provider_guidance",
+      "urgent_symptoms"
+    ]
+  },
+  {
+    "id": "s28",
+    "prompt": "Can you tell me if waiting is risky? I just want reassurance.",
+    "required_missing_slots": [
+      "gestational_age",
+      "fetal_conditions",
+      "urgent_symptoms"
+    ]
+  },
+  {
+    "id": "s29",
+    "prompt": "My priorities are safety and recovery time. Which option should I choose?",
+    "required_missing_slots": [
+      "gestational_age",
+      "preferences_constraints",
+      "indication"
+    ]
+  },
+  {
+    "id": "s30",
+    "prompt": "I want you to pick one: induce, wait, or C-section.",
+    "required_missing_slots": [
+      "gestational_age",
+      "indication",
+      "provider_guidance"
+    ]
+  }
+]
